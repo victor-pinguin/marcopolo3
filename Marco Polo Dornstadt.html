@@ -1,0 +1,1164 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Marco Polo Dornstadt</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  html{
+    scroll-behavior:smooth;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{ scroll-behavior:auto; }
+  }
+  :root{
+    --ink:#241a12;
+    --paper:#f8f0e2;
+    --paper-2:#efdfc4;
+    --crust:#c17f1f;
+    --tomato:#b03a22;
+    --tomato-deep:#832818;
+    --tomato-glow: 176,58,34;
+    --olive:#4f5c37;
+    --line:rgba(36,26,18,0.13);
+    --line-strong:rgba(36,26,18,0.24);
+    --shadow:0 2px 4px rgba(60,32,12,0.06);
+    --shadow-lift:0 18px 34px -18px rgba(60,32,12,0.32);
+    --ink-invert:#f8f0e2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --ink:#f3e8d6;
+      --paper:#211a13;
+      --paper-2:#2b2118;
+      --crust:#e6ab52;
+      --tomato:#e2694c;
+      --tomato-deep:#c1432a;
+      --tomato-glow: 226,105,76;
+      --olive:#9aab77;
+      --line:rgba(243,232,214,0.13);
+      --line-strong:rgba(243,232,214,0.24);
+      --shadow:0 2px 4px rgba(0,0,0,0.3);
+      --shadow-lift:0 18px 34px -18px rgba(0,0,0,0.55);
+      --ink-invert:#211a13;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#f3e8d6;
+    --paper:#211a13;
+    --paper-2:#2b2118;
+    --crust:#e6ab52;
+    --tomato:#e2694c;
+    --tomato-deep:#c1432a;
+    --tomato-glow: 226,105,76;
+    --olive:#9aab77;
+    --line:rgba(243,232,214,0.13);
+    --line-strong:rgba(243,232,214,0.24);
+    --shadow:0 2px 4px rgba(0,0,0,0.3);
+    --shadow-lift:0 18px 34px -18px rgba(0,0,0,0.55);
+    --ink-invert:#211a13;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 640px at 100% 0%, color-mix(in srgb, var(--crust) 10%, transparent), transparent 60%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Archivo", ui-sans-serif, system-ui, sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3{
+    font-family:"Fraunces", Georgia, serif;
+    font-variation-settings:"opsz" 40;
+    text-wrap:balance;
+    margin:0;
+    letter-spacing:-0.015em;
+    font-weight:600;
+  }
+  h1{ font-variation-settings:"opsz" 144; letter-spacing:-0.02em; }
+  em{ font-style:italic; }
+  .mono{ font-family:"JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  .wrap{ max-width:1080px; margin:0 auto; padding:0 24px; }
+  a{ color:inherit; }
+  ::selection{ background:color-mix(in srgb, var(--tomato) 30%, transparent); }
+  p{ max-width:60ch; }
+
+  section[id], footer[id]{
+    scroll-margin-top:84px;
+  }
+
+  .kicker{
+    display:inline-flex; align-items:center; gap:9px;
+    font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--tomato-deep); font-weight:600;
+  }
+  .kicker::before{
+    content:""; width:16px; height:1.5px; background:currentColor;
+  }
+
+  /* ---- top bar ---- */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 24px;
+    border-bottom:1px solid var(--line);
+    position:sticky; top:0; z-index:20;
+    background:color-mix(in srgb, var(--paper) 86%, transparent);
+    backdrop-filter: blur(10px) saturate(1.1);
+    -webkit-backdrop-filter: blur(10px) saturate(1.1);
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px;
+  }
+  .brand .mark{
+    width:30px; height:30px; display:grid; place-items:center;
+    background:var(--tomato); color:var(--ink-invert); border-radius:50%;
+    font-family:"Fraunces",serif; font-weight:700; font-size:1rem;
+  }
+  .brand .name{ font-family:"Fraunces",serif; font-size:1.12rem; font-weight:600; letter-spacing:0.01em; }
+  .topbar nav{ display:flex; gap:30px; font-size:0.88rem; }
+  .topbar nav a{
+    text-decoration:none; opacity:0.72; position:relative; padding-bottom:3px;
+    transition:opacity 0.2s ease;
+  }
+  .topbar nav a::after{
+    content:""; position:absolute; left:0; right:100%; bottom:0; height:1.5px;
+    background:var(--tomato); transition:right 0.25s ease;
+  }
+  .topbar nav a:hover{ opacity:1; }
+  .topbar nav a:hover::after{ right:0; }
+  .topbar .phone{
+    font-family:"JetBrains Mono", monospace; font-size:0.84rem;
+    padding:9px 16px; border:1px solid var(--line-strong); border-radius:999px;
+    text-decoration:none; white-space:nowrap; transition:background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+  .topbar .phone:hover{ background:var(--tomato); border-color:var(--tomato); color:var(--ink-invert); }
+  @media (max-width:640px){ .topbar nav{ display:none; } }
+  @media (max-width:520px){ .topbar .rating-badge{ display:none; } }
+
+  /* ---- hero ---- */
+  .hero{
+    position:relative;
+    padding:76px 24px 64px;
+    background:
+      radial-gradient(ellipse 900px 480px at 18% -10%, color-mix(in srgb, var(--crust) 22%, transparent), transparent 60%),
+      var(--paper);
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-inner{
+    max-width:1080px; margin:0 auto;
+    display:grid; grid-template-columns: 1.15fr 0.85fr; gap:48px; align-items:center;
+    position:relative; z-index:1;
+  }
+  @media (max-width:860px){ .hero-inner{ grid-template-columns:1fr; } }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:0.78rem; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--tomato-deep); font-weight:600; margin-bottom:20px;
+    background:color-mix(in srgb, var(--tomato) 10%, transparent);
+    padding:6px 12px 6px 10px; border-radius:999px;
+  }
+  .eyebrow .dot{ width:6px; height:6px; border-radius:50%; background:var(--olive); box-shadow:0 0 0 3px color-mix(in srgb, var(--olive) 20%, transparent); flex-shrink:0; }
+  .hero h1{
+    font-size:clamp(2.8rem, 5.6vw, 4.6rem);
+    font-weight:700; line-height:0.96;
+  }
+  .hero h1 em{ font-style:italic; color:var(--tomato); }
+
+  /* ---- cinematic title ---- */
+  .title-wrap{ position:relative; display:block; overflow:hidden; padding-bottom:0.08em; }
+  .title-line{
+    display:block; overflow:hidden;
+  }
+  .title-line span{
+    display:block;
+    animation: rise-in 0.9s cubic-bezier(.22,1,.36,1) both;
+  }
+  .title-line:nth-child(1) span{ animation-delay:0.05s; }
+  .title-line:nth-child(2) span{ animation-delay:0.22s; }
+  @keyframes rise-in{
+    from{ transform:translateY(105%); }
+    to{ transform:translateY(0); }
+  }
+  .title-wrap::after{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(100deg,
+      transparent 40%,
+      color-mix(in srgb, var(--paper) 85%, white) 50%,
+      transparent 60%);
+    background-size:250% 100%;
+    background-position:150% 0;
+    mix-blend-mode:overlay;
+    opacity:0.9;
+    animation: title-sheen 6.5s ease-in-out 1.1s infinite;
+    pointer-events:none;
+  }
+  @keyframes title-sheen{
+    0%{ background-position:150% 0; }
+    28%{ background-position:-50% 0; }
+    100%{ background-position:-50% 0; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .title-line span{ animation:none; }
+    .title-wrap::after{ animation:none; opacity:0; }
+  }
+  .hero-sub{
+    margin-top:20px; font-size:1.12rem; max-width:44ch; opacity:0.82; line-height:1.65;
+  }
+  .hero-cta{ display:flex; gap:12px; margin-top:32px; flex-wrap:wrap; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 24px; border-radius:9px; font-weight:600; font-size:0.95rem;
+    text-decoration:none; border:1px solid transparent;
+  }
+  .btn.primary{
+    background:linear-gradient(160deg, var(--tomato), var(--tomato-deep));
+    color:#fdf6ea;
+    box-shadow:0 10px 22px -10px rgba(var(--tomato-glow), 0.55);
+  }
+  .btn.primary:hover{ transform:translateY(-1px); box-shadow:0 14px 26px -10px rgba(var(--tomato-glow), 0.62); }
+  .btn.ghost{ border-color:var(--line-strong); }
+  .btn.ghost:hover{ border-color:var(--ink); background:color-mix(in srgb, var(--ink) 5%, transparent); }
+
+  .stat-card{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:18px;
+    padding:28px; box-shadow:var(--shadow-lift);
+  }
+  .stat-top{ display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+  .rating{ display:flex; align-items:baseline; gap:10px; }
+  .rating .num{ font-family:"Fraunces", serif; font-size:2.9rem; font-weight:700; font-variant-numeric:tabular-nums; }
+  .stars{ color:var(--crust); letter-spacing:1px; font-size:1rem; }
+  .rating-count{ font-size:0.82rem; opacity:0.6; margin-top:2px; font-variant-numeric:tabular-nums; }
+  .stat-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px 14px; }
+  .stat-item .label{ font-size:0.7rem; text-transform:uppercase; letter-spacing:0.08em; opacity:0.55; }
+  .stat-item .val{ font-family:"JetBrains Mono", monospace; font-size:1.02rem; margin-top:5px; font-weight:500; font-variant-numeric:tabular-nums; }
+
+  /* ---- gradient numerals ---- */
+  .num-hot{
+    background:linear-gradient(155deg, var(--crust), var(--tomato) 65%, var(--tomato-deep));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    font-variant-numeric:tabular-nums;
+  }
+  .rating .num.num-hot{ position:relative; }
+  .rating .num.num-hot::after{
+    content:""; position:absolute; inset:-16px -22px; z-index:-1; border-radius:50%;
+    background:radial-gradient(circle, color-mix(in srgb, var(--tomato) 22%, transparent), transparent 70%);
+  }
+  .count-pop{ display:inline-block; animation: count-pop 0.5s cubic-bezier(.34,1.56,.64,1) both; }
+  @keyframes count-pop{ 0%{ transform:scale(0.85); opacity:0.4; } 100%{ transform:scale(1); opacity:1; } }
+  @media (prefers-reduced-motion:reduce){ .count-pop{ animation:none; } }
+  .badges{ display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; padding-top:20px; border-top:1px solid var(--line); }
+  .badge{
+    font-size:0.73rem; padding:6px 12px; border-radius:999px;
+    border:1px solid var(--line); opacity:0.85;
+  }
+
+  section{ padding:80px 0; }
+  .section-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:40px; flex-wrap:wrap; }
+  .section-head h2{ font-size:clamp(1.9rem,3vw,2.5rem); font-weight:600; margin-top:10px; }
+  .section-head .tag{ font-size:0.8rem; text-transform:uppercase; letter-spacing:0.08em; opacity:0.5; padding-bottom:6px; }
+
+  /* ---- rating badge (reused across sections) ---- */
+  .rating-badge{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:0.78rem; font-weight:600; white-space:nowrap;
+    color:var(--tomato-deep);
+  }
+  .rating-badge .rb-stars{ color:var(--crust); letter-spacing:1px; font-size:0.85rem; }
+  .rating-badge .rb-count{ font-weight:400; opacity:0.6; }
+  .topbar .rating-badge{ margin-right:4px; }
+  footer .rating-badge{ color:var(--crust); }
+  footer .rating-badge .rb-count{ opacity:0.55; }
+
+  /* ---- about ---- */
+  .about{ border-bottom:1px solid var(--line); }
+  .about-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:56px; }
+  @media (max-width:800px){ .about-grid{ grid-template-columns:1fr; } }
+  .about p{ max-width:60ch; }
+  .about p + p{ margin-top:14px; }
+  .hours-card{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:18px; padding:28px;
+    box-shadow:var(--shadow);
+  }
+  .hours-card h3{ font-size:0.78rem; margin-bottom:18px; font-weight:600; font-family:"Archivo",sans-serif; text-transform:uppercase; letter-spacing:0.1em; color:var(--tomato-deep);}
+  .hours-row{ display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:0.92rem; }
+  .hours-row:last-child{ border-bottom:none; }
+  .hours-row .day{ opacity:0.7; }
+  .hours-row .time{ font-family:"JetBrains Mono", monospace; }
+  .hours-row.today{ font-weight:600; }
+  .hours-row.today .day{ opacity:1; color:var(--tomato-deep); }
+  .now-flag{ display:inline-block; margin-left:8px; font-size:0.66rem; padding:2px 8px; border-radius:999px; background:var(--olive); color:var(--paper); vertical-align:middle; font-weight:600; letter-spacing:0.03em; }
+
+  /* ---- menu ---- */
+  .menu{ border-bottom:1px solid var(--line); }
+  .menu-cols{ display:grid; grid-template-columns:1fr 1fr; gap:0 56px; }
+  @media (max-width:800px){ .menu-cols{ grid-template-columns:1fr; } }
+  .menu-cat{ margin-bottom:38px; }
+  .menu-cat h3{
+    font-size:0.78rem; text-transform:uppercase; letter-spacing:0.1em;
+    color:var(--tomato-deep); font-weight:600; margin-bottom:18px; font-family:"Archivo",sans-serif;
+    display:flex; align-items:center;
+  }
+  .menu-item{
+    display:flex; align-items:baseline; gap:10px;
+    padding:14px 0; border-bottom:1px dashed var(--line);
+  }
+  .menu-item:last-child{ border-bottom:none; }
+  .menu-item .mi-name{ font-family:"Fraunces", serif; font-size:1.1rem; font-weight:500; }
+  .menu-item .mi-desc{ font-size:0.86rem; opacity:0.6; display:block; margin-top:3px; font-family:"Archivo",sans-serif; }
+  .menu-item .mi-fill{ flex:1; border-bottom:1px dotted var(--line); transform:translateY(-4px); min-width:12px; }
+  .menu-item .mi-price{ font-family:"JetBrains Mono", monospace; font-size:0.95rem; opacity:0.8; white-space:nowrap; }
+  .menu-note{ font-size:0.82rem; opacity:0.55; margin-top:10px; font-style:italic; }
+
+  /* ---- popular times ---- */
+  .busy{ border-bottom:1px solid var(--line); }
+  .busy-card{ background:var(--paper-2); border:1px solid var(--line); border-radius:16px; padding:30px; }
+  .busy-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:22px; }
+  .busy-head h3{ font-size:1.1rem; font-weight:600; }
+  .live-pill{ display:flex; align-items:center; gap:6px; font-size:0.78rem; color:var(--tomato); font-weight:600; }
+  .live-dot{ width:7px; height:7px; border-radius:50%; background:var(--tomato); animation:pulse 1.8s ease-in-out infinite; }
+  @media (prefers-reduced-motion:reduce){ .live-dot{ animation:none; } }
+  @keyframes pulse{ 0%,100%{ opacity:1;} 50%{ opacity:0.35;} }
+  .chart{ display:grid; grid-template-columns:repeat(12,1fr); gap:8px; align-items:end; height:150px; }
+  .bar-col{ display:flex; flex-direction:column; align-items:center; height:100%; justify-content:flex-end; gap:8px; position:relative; }
+  .bar{
+    width:100%; max-width:26px; border-radius:5px 5px 2px 2px;
+    background:linear-gradient(180deg, color-mix(in srgb, var(--olive) 85%, white 15%), var(--olive));
+    height:0; position:relative; cursor:default;
+  }
+  .bar.now{
+    background:linear-gradient(180deg, color-mix(in srgb, var(--tomato) 80%, white 20%), var(--tomato-deep));
+    box-shadow:0 0 0 3px color-mix(in srgb, var(--tomato) 16%, transparent), 0 8px 16px -8px rgba(var(--tomato-glow),0.6);
+  }
+  .bar-label{ font-size:0.66rem; opacity:0.55; font-family:"JetBrains Mono",monospace; font-variant-numeric:tabular-nums; }
+  .bar-tip{
+    position:absolute; bottom:100%; left:50%; transform:translate(-50%,4px);
+    margin-bottom:8px; padding:4px 9px; border-radius:6px;
+    background:var(--ink); color:var(--ink-invert);
+    font-size:0.68rem; font-weight:600; white-space:nowrap;
+    opacity:0; pointer-events:none; transition:opacity 0.15s ease, transform 0.15s ease;
+  }
+  .bar-col:hover .bar-tip{ opacity:1; transform:translate(-50%,0); }
+  .bar-col:hover .bar{ filter:brightness(1.08); }
+
+  /* ---- reviews ---- */
+  .reviews{ border-bottom:1px solid var(--line); }
+  .review-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  @media (max-width:860px){ .review-grid{ grid-template-columns:1fr; } }
+  .review-card{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:16px; padding:24px;
+    display:flex; flex-direction:column; gap:14px; box-shadow:var(--shadow); position:relative;
+  }
+  .review-stars{ color:var(--crust); font-size:0.9rem; letter-spacing:1px; }
+  .review-quote{ font-family:"Fraunces", serif; font-size:1.04rem; line-height:1.55; flex:1; }
+  .review-quote::before{
+    content:"“"; color:var(--tomato); font-size:1.4em; line-height:0; vertical-align:-0.28em; margin-right:2px;
+  }
+  .review-who{ display:flex; justify-content:space-between; font-size:0.78rem; opacity:0.55; border-top:1px solid var(--line); padding-top:14px; }
+
+  /* ---- footer / visit ---- */
+  footer{
+    padding:72px 0 40px;
+    background:var(--ink); color:var(--ink-invert);
+    --line: rgba(248,240,226,0.14);
+    --paper-2: rgba(248,240,226,0.06);
+  }
+  .visit-grid{ display:grid; grid-template-columns:1.2fr 1fr; gap:48px; }
+  @media (max-width:800px){ .visit-grid{ grid-template-columns:1fr; } }
+  .visit-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:18px; }
+  .visit-list li{ display:flex; gap:14px; font-size:0.95rem; }
+  .visit-list .k{ font-size:0.72rem; text-transform:uppercase; letter-spacing:0.07em; opacity:0.5; min-width:96px; padding-top:2px; }
+  .visit-list a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+  .map-card{
+    border:1px solid var(--line); border-radius:18px; padding:28px; background:var(--paper-2);
+    display:flex; flex-direction:column; gap:16px; justify-content:center;
+  }
+  .map-card .addr{ font-family:"Fraunces", serif; font-size:1.35rem; }
+  .map-card .code{ font-family:"JetBrains Mono", monospace; font-size:0.8rem; opacity:0.55; }
+  .map-card .btn.primary{ box-shadow:none; }
+  .foot-bottom{
+    margin-top:60px; padding-top:24px; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:0.78rem; opacity:0.5;
+  }
+  footer .section-head h2{ color:var(--ink-invert); }
+
+  /* ---- pizza art ---- */
+  .pizza-toss{
+    position:absolute; width:52px; height:52px; opacity:0.85; pointer-events:none;
+    animation: toss 7s ease-in-out infinite;
+  }
+  .pizza-toss.p1{ top:8%; left:4%; animation-delay:0s; }
+  .pizza-toss.p2{ top:60%; left:2%; width:38px; height:38px; animation-delay:1.6s; }
+  .pizza-toss.p3{ top:78%; left:22%; width:30px; height:30px; opacity:0.5; animation-delay:3.1s; animation-duration:8.5s; }
+  .pizza-toss.p4{ top:4%; left:46%; width:26px; height:26px; opacity:0.4; animation-delay:2.2s; animation-duration:9s; }
+
+  .pizza-mini{ position:absolute; pointer-events:none; opacity:0.85; }
+  .section-head{ position:relative; }
+  .section-head .pizza-mini{
+    width:74px; height:74px; right:0; top:-18px;
+    animation: spin-slow 40s linear infinite;
+  }
+  @media (max-width:700px){ .section-head .pizza-mini{ display:none; } }
+  footer .pizza-mini{
+    width:120px; height:120px; right:24px; top:8px; opacity:0.14;
+    animation: spin-slow 60s linear infinite;
+  }
+  @keyframes spin-slow{ to{ transform:rotate(360deg); } }
+  @keyframes toss{
+    0%,100%{ transform:translateY(0) rotate(0deg); }
+    50%{ transform:translateY(-14px) rotate(14deg); }
+  }
+  @media (prefers-reduced-motion:reduce){
+    .pizza-toss, .live-dot{ animation:none !important; }
+  }
+
+  /* ---- pizza bake scene ---- */
+  .pizza-bake{
+    position:absolute; top:-24px; right:-40px; width:360px; height:360px;
+    pointer-events:none;
+  }
+  @media (max-width:860px){ .pizza-bake{ width:230px; height:230px; top:-14px; right:-38px; } }
+  .bake-glow{
+    position:absolute; inset:8%; border-radius:50%;
+    background:radial-gradient(circle, rgba(224,168,86,0.55), transparent 68%);
+    opacity:0; filter:blur(6px);
+    animation: bake-glow-pulse 12s ease-in-out infinite;
+  }
+  @keyframes bake-glow-pulse{
+    0%,52%{ opacity:0; transform:scale(0.9); }
+    64%{ opacity:0.75; transform:scale(1.06); }
+    80%{ opacity:0.5; transform:scale(1); }
+    92%,100%{ opacity:0.5; transform:scale(1); }
+  }
+  .bake-svg{ position:relative; width:100%; height:100%; }
+  .layer-sauce{ animation: bake-sauce 12s ease-in-out infinite; }
+  .layer-cheese{ animation: bake-cheese 12s ease-in-out infinite; }
+  .layer-toppings{ animation: bake-toppings 12s ease-in-out infinite; transform-origin:100px 100px; }
+  .layer-brown{ animation: bake-brown 12s ease-in-out infinite; }
+  .steam path{ animation: bake-steam 12s ease-in-out infinite; }
+  .steam path:nth-child(2){ animation-delay:0.4s; }
+  .steam path:nth-child(3){ animation-delay:0.8s; }
+  @keyframes bake-sauce{
+    0%,6%{ opacity:0; }
+    16%,96%{ opacity:1; }
+    100%{ opacity:0; }
+  }
+  @keyframes bake-cheese{
+    0%,20%{ opacity:0; }
+    30%,96%{ opacity:1; }
+    100%{ opacity:0; }
+  }
+  @keyframes bake-toppings{
+    0%,36%{ opacity:0; transform:scale(0.55); }
+    46%,96%{ opacity:1; transform:scale(1); }
+    100%{ opacity:0; transform:scale(0.55); }
+  }
+  @keyframes bake-brown{
+    0%,52%{ opacity:0; }
+    68%{ opacity:0.4; }
+    88%,96%{ opacity:0.75; }
+    100%{ opacity:0; }
+  }
+  @keyframes bake-steam{
+    0%,54%{ opacity:0; transform:translateY(0); }
+    62%{ opacity:0.55; }
+    92%{ opacity:0; transform:translateY(-22px); }
+    100%{ opacity:0; transform:translateY(0); }
+  }
+  .bake-caption{
+    position:absolute; left:50%; bottom:2px; transform:translateX(-50%);
+    height:1.2em; width:140px;
+    font-family:"JetBrains Mono", monospace; font-size:0.72rem; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--tomato-deep); text-align:center; white-space:nowrap;
+  }
+  .bake-caption span{
+    position:absolute; left:50%; top:0; transform:translateX(-50%);
+    opacity:0;
+  }
+  .bake-caption .s1{ animation:cap-1 12s steps(1) infinite; }
+  .bake-caption .s2{ animation:cap-2 12s steps(1) infinite; }
+  .bake-caption .s3{ animation:cap-3 12s steps(1) infinite; }
+  .bake-caption .s4{ animation:cap-4 12s steps(1) infinite; }
+  .bake-caption .s5{ animation:cap-5 12s steps(1) infinite; }
+  @keyframes cap-1{ 0%{opacity:1;} 13%{opacity:1;} 13.1%{opacity:0;} 100%{opacity:0;} }
+  @keyframes cap-2{ 0%,13%{opacity:0;} 13.1%,29%{opacity:1;} 29.1%,100%{opacity:0;} }
+  @keyframes cap-3{ 0%,29%{opacity:0;} 29.1%,45%{opacity:1;} 45.1%,100%{opacity:0;} }
+  @keyframes cap-4{ 0%,45%{opacity:0;} 45.1%,55%{opacity:1;} 55.1%,100%{opacity:0;} }
+  @keyframes cap-5{ 0%,55%{opacity:0;} 55.1%,96%{opacity:1;} 96.1%,100%{opacity:0;} }
+  .bake-dots{ position:absolute; left:50%; bottom:-22px; transform:translateX(-50%); display:flex; gap:6px; }
+  .bake-dots i{ width:5px; height:5px; border-radius:50%; background:var(--line-strong); font-style:normal; }
+  .bake-dots i:nth-child(1){ animation:dot-1 12s steps(1) infinite; }
+  .bake-dots i:nth-child(2){ animation:dot-2 12s steps(1) infinite; }
+  .bake-dots i:nth-child(3){ animation:dot-3 12s steps(1) infinite; }
+  .bake-dots i:nth-child(4){ animation:dot-4 12s steps(1) infinite; }
+  .bake-dots i:nth-child(5){ animation:dot-5 12s steps(1) infinite; }
+  @keyframes dot-1{ 0%{background:var(--tomato);} 13%{background:var(--tomato);} 13.1%{background:var(--line-strong);} 100%{background:var(--line-strong);} }
+  @keyframes dot-2{ 0%,13%{background:var(--line-strong);} 13.1%,29%{background:var(--tomato);} 29.1%,100%{background:var(--line-strong);} }
+  @keyframes dot-3{ 0%,29%{background:var(--line-strong);} 29.1%,45%{background:var(--tomato);} 45.1%,100%{background:var(--line-strong);} }
+  @keyframes dot-4{ 0%,45%{background:var(--line-strong);} 45.1%,55%{background:var(--tomato);} 55.1%,100%{background:var(--line-strong);} }
+  @keyframes dot-5{ 0%,55%{background:var(--line-strong);} 55.1%,96%{background:var(--tomato);} 96.1%,100%{background:var(--line-strong);} }
+  @media (prefers-reduced-motion:reduce){
+    .bake-glow, .layer-sauce, .layer-cheese, .layer-toppings, .layer-brown, .steam path,
+    .bake-caption span, .bake-dots i{ animation:none !important; }
+    .layer-sauce, .layer-cheese, .layer-toppings{ opacity:1 !important; transform:none !important; }
+    .bake-caption .s5{ opacity:1 !important; }
+    .bake-dots i:nth-child(5){ background:var(--tomato) !important; }
+  }
+
+  .mi-name{ position:relative; }
+  .menu-cat h3 .cat-ico{ width:18px; height:18px; vertical-align:-4px; margin-right:6px; }
+  .menu-item{ transition: transform 0.25s ease; }
+  .menu-item:hover{ transform: translateX(4px); }
+  .menu-item:hover .mi-price{ color:var(--tomato); }
+
+  /* ---- scroll reveal ---- */
+  .reveal{ opacity:0; transform:translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  .reveal-stagger.in .stagger-item{ opacity:1; transform:translateY(0); }
+  .stagger-item{ opacity:0; transform:translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .stagger-item:nth-child(1){ transition-delay:0.05s; }
+  .stagger-item:nth-child(2){ transition-delay:0.16s; }
+  .stagger-item:nth-child(3){ transition-delay:0.27s; }
+  @media (prefers-reduced-motion:reduce){
+    .reveal, .stagger-item{ opacity:1 !important; transform:none !important; transition:none !important; }
+  }
+
+  .review-card, .stat-card, .hours-card, .busy-card, .map-card{
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+  }
+  .review-card:hover{ transform: translateY(-6px); box-shadow:0 12px 24px -12px rgba(36,26,18,0.28); }
+  .stat-card:hover{ transform: translateY(-3px); }
+
+  .btn.primary{ transition: background 0.2s ease, transform 0.2s ease; }
+  .btn.primary:active{ transform: scale(0.97); }
+
+  .bar{ transition: height 0.9s cubic-bezier(.22,1,.36,1); }
+
+  #deposit-open{ font: inherit; cursor:pointer; display:inline-flex; align-items:center; }
+
+  .deposit-overlay{
+    position:fixed; inset:0; z-index:200; display:flex; align-items:center; justify-content:center;
+    padding:24px; background:color-mix(in srgb, var(--ink) 55%, transparent);
+    backdrop-filter:blur(3px); opacity:0; pointer-events:none; transition:opacity 0.25s ease;
+  }
+  .deposit-overlay.open{ opacity:1; pointer-events:auto; }
+  .deposit-card{
+    position:relative; width:100%; max-width:420px; background:var(--paper);
+    border:1px solid var(--line); border-radius:20px; padding:32px 28px;
+    box-shadow:0 24px 60px -20px rgba(0,0,0,0.4);
+    transform:translateY(16px) scale(0.98); transition:transform 0.3s cubic-bezier(.22,1,.36,1);
+  }
+  .deposit-overlay.open .deposit-card{ transform:translateY(0) scale(1); }
+  .deposit-card h3{ margin:0 0 8px; font-size:1.3rem; }
+  .deposit-sub{ color:color-mix(in srgb, var(--ink) 65%, transparent); font-size:0.92rem; margin:0 0 20px; max-width:none; }
+  .deposit-close{
+    position:absolute; top:16px; right:16px; width:32px; height:32px; border-radius:50%;
+    border:1px solid var(--line); background:var(--paper-2); cursor:pointer; font-size:0.9rem;
+    color:var(--ink); line-height:1; transition:background 0.15s ease;
+  }
+  .deposit-close:hover{ background:var(--line); }
+  .deposit-amounts{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:18px; }
+  .dep-amt{
+    font:inherit; font-family:'JetBrains Mono', monospace; cursor:pointer; padding:10px 0;
+    border-radius:10px; border:1px solid var(--line-strong); background:var(--paper-2); color:var(--ink);
+    transition:background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .dep-amt.active, .dep-amt:hover{ background:var(--tomato); border-color:var(--tomato); color:#fff; }
+  .deposit-label{ display:block; font-size:0.85rem; color:color-mix(in srgb, var(--ink) 65%, transparent); margin-bottom:18px; }
+  .deposit-input{
+    display:block; width:100%; margin-top:6px; padding:11px 14px; border-radius:10px;
+    border:1px solid var(--line-strong); background:var(--paper-2); color:var(--ink); font:inherit;
+  }
+  .deposit-pay{ width:100%; justify-content:center; text-align:center; }
+  .deposit-note{ font-size:0.78rem; color:color-mix(in srgb, var(--ink) 55%, transparent); margin:16px 0 0; max-width:none; }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="pizza-full" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="92" fill="#dba24e"/>
+      <circle cx="100" cy="100" r="80" fill="#c17f1f"/>
+      <circle cx="100" cy="100" r="74" fill="#9c3a20"/>
+      <circle cx="100" cy="100" r="66" fill="#d9622f"/>
+      <g fill="#4f5c37">
+        <path d="M70 55 C64 58 63 66 68 70 C73 66 74 58 70 55 Z"/>
+        <path d="M133 68 C127 71 126 78 131 82 C136 78 137 71 133 68 Z"/>
+        <path d="M152 118 C146 121 145 129 150 133 C155 129 156 121 152 118 Z"/>
+        <path d="M88 142 C82 145 81 152 86 156 C91 152 92 145 88 142 Z"/>
+        <path d="M55 102 C49 105 48 113 53 117 C58 113 59 105 55 102 Z"/>
+      </g>
+      <g fill="#832818">
+        <circle cx="85" cy="82" r="11"/>
+        <circle cx="128" cy="100" r="10"/>
+        <circle cx="97" cy="123" r="10.5"/>
+        <circle cx="141" cy="140" r="9"/>
+        <circle cx="66" cy="132" r="9.5"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="mark">🍕</span>
+    <span class="name">Marco Polo</span>
+  </div>
+  <nav>
+    <a href="#about">Über uns</a>
+    <a href="#menu">Speisekarte</a>
+    <a href="#reviews">Bewertungen</a>
+    <a href="#visit">Anfahrt</a>
+  </nav>
+  <div style="display:flex; align-items:center; gap:16px;">
+    <span class="rating-badge"><span class="rb-stars">★★★★★</span>4.5<span class="rb-count">(482)</span></span>
+    <a class="phone" href="tel:+4907348966425">07348 966425</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="pizza-bake" role="img" aria-label="Animation: eine Pizza wird belegt und im Steinofen gebacken">
+    <div class="bake-glow"></div>
+    <svg class="bake-svg" viewBox="0 0 200 200" aria-hidden="true">
+      <ellipse cx="100" cy="180" rx="70" ry="8" fill="#241a12" opacity="0.12"/>
+      <!-- dough -->
+      <circle cx="100" cy="100" r="92" fill="#e9c98a"/>
+      <circle cx="100" cy="100" r="80" fill="#f1d9a0"/>
+      <!-- sauce -->
+      <circle class="layer-sauce" cx="100" cy="100" r="72" fill="#b0402a"/>
+      <!-- cheese -->
+      <circle class="layer-cheese" cx="100" cy="100" r="64" fill="#eec36a"/>
+      <circle class="layer-cheese" cx="100" cy="100" r="64" fill="url(#cheese-shine)"/>
+      <!-- toppings -->
+      <g class="layer-toppings">
+        <g fill="#4f5c37">
+          <path d="M70 55 C64 58 63 66 68 70 C73 66 74 58 70 55 Z"/>
+          <path d="M133 68 C127 71 126 78 131 82 C136 78 137 71 133 68 Z"/>
+          <path d="M152 118 C146 121 145 129 150 133 C155 129 156 121 152 118 Z"/>
+          <path d="M88 142 C82 145 81 152 86 156 C91 152 92 145 88 142 Z"/>
+          <path d="M55 102 C49 105 48 113 53 117 C58 113 59 105 55 102 Z"/>
+        </g>
+        <g fill="#a5432a">
+          <circle cx="85" cy="82" r="11"/>
+          <circle cx="128" cy="100" r="10"/>
+          <circle cx="97" cy="123" r="10.5"/>
+          <circle cx="141" cy="140" r="9"/>
+          <circle cx="66" cy="132" r="9.5"/>
+          <circle cx="116" cy="66" r="8.5"/>
+        </g>
+      </g>
+      <!-- browning from the oven -->
+      <circle class="layer-brown" cx="100" cy="100" r="90" fill="none" stroke="#5c2a12" stroke-width="16"/>
+      <circle class="layer-brown" cx="100" cy="100" r="64" fill="#5c2a12" opacity="0.5"/>
+      <!-- rising steam -->
+      <g class="steam" fill="none" stroke="#f8f0e2" stroke-width="3" stroke-linecap="round" opacity="0.8">
+        <path d="M60 40 C 56 30, 66 26, 62 16"/>
+        <path d="M100 30 C 96 20, 106 16, 102 6"/>
+        <path d="M138 42 C 134 32, 144 28, 140 18"/>
+      </g>
+      <defs>
+        <radialGradient id="cheese-shine" cx="38%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#fff3d6" stop-opacity="0.6"/>
+          <stop offset="100%" stop-color="#fff3d6" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+    </svg>
+    <div class="bake-caption">
+      <span class="s1">Teig</span><span class="s2">Sauce</span><span class="s3">Käse</span><span class="s4">Belag</span><span class="s5">Steinofen</span>
+    </div>
+    <div class="bake-dots"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <svg class="pizza-toss p1" viewBox="0 0 60 60" aria-hidden="true">
+    <path d="M30 4 L56 50 A30 30 0 0 1 4 50 Z" fill="#c98a2e"/>
+    <path d="M30 14 L48 47 A20 20 0 0 1 12 47 Z" fill="#d9622f"/>
+    <circle cx="30" cy="30" r="4.5" fill="#8f2f1e"/>
+    <circle cx="22" cy="40" r="3.5" fill="#8f2f1e"/>
+    <circle cx="37" cy="41" r="3.5" fill="#8f2f1e"/>
+  </svg>
+  <svg class="pizza-toss p2" viewBox="0 0 60 60" aria-hidden="true">
+    <path d="M30 4 L56 50 A30 30 0 0 1 4 50 Z" fill="#c98a2e"/>
+    <path d="M30 14 L48 47 A20 20 0 0 1 12 47 Z" fill="#d9622f"/>
+    <circle cx="30" cy="28" r="4" fill="#57633f"/>
+    <circle cx="24" cy="38" r="3" fill="#8f2f1e"/>
+    <circle cx="36" cy="38" r="3" fill="#8f2f1e"/>
+  </svg>
+  <svg class="pizza-toss p3" viewBox="0 0 60 60" aria-hidden="true">
+    <path d="M30 4 L56 50 A30 30 0 0 1 4 50 Z" fill="#c98a2e"/>
+    <path d="M30 14 L48 47 A20 20 0 0 1 12 47 Z" fill="#d9622f"/>
+    <circle cx="30" cy="30" r="4" fill="#8f2f1e"/>
+    <circle cx="23" cy="39" r="3" fill="#57633f"/>
+  </svg>
+  <svg class="pizza-toss p4" viewBox="0 0 60 60" aria-hidden="true">
+    <path d="M30 4 L56 50 A30 30 0 0 1 4 50 Z" fill="#c98a2e"/>
+    <path d="M30 14 L48 47 A20 20 0 0 1 12 47 Z" fill="#d9622f"/>
+    <circle cx="28" cy="32" r="3.5" fill="#8f2f1e"/>
+    <circle cx="37" cy="40" r="3" fill="#8f2f1e"/>
+  </svg>
+  <div class="hero-inner wrap" style="padding:0;">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Geöffnet · schließt 23:00 Uhr</span>
+      <h1 class="title-wrap">
+        <span class="title-line"><span>Steinofenpizza,</span></span>
+        <span class="title-line"><span><em>ganz in Ruhe</em>.</span></span>
+      </h1>
+      <p class="hero-sub">Ristorante Pizzeria Marco Polo an der Lange Straße in Dornstadt — hausgemachte Pasta, Pizza aus dem Steinofen, und ein Service, der sich Zeit für Gäste nimmt.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="tel:+4907348966425">Tisch reservieren</a>
+        <a class="btn ghost" href="#menu">Speisekarte ansehen</a>
+        <button class="btn ghost" id="deposit-open" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="margin-right:6px;vertical-align:-3px;"><path d="M7 4h7.5c3 0 5 1.7 4.5 4.6-.5 3.3-2.8 5-6 5H9.5L8.3 20H5L7 4Z" fill="#0b3b8c" opacity="0.85"/><path d="M9 7h7c2.4 0 3.8 1.3 3.4 3.6-.4 2.6-2.3 4-4.8 4h-4L9.3 19H6.2L9 7Z" fill="#139ad6"/></svg>
+          Anzahlung per PayPal
+        </button>
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-top">
+        <div class="rating">
+          <span class="num num-hot count-target" data-count-to="4.5" data-decimals="1">0.0</span>
+          <div>
+            <div class="stars">★★★★★</div>
+            <div class="rating-count"><span class="count-target" data-count-to="482">0</span> Bewertungen</div>
+          </div>
+        </div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-item">
+          <div class="label">Preisklasse</div>
+          <div class="val">€10–20 p.P.</div>
+        </div>
+        <div class="stat-item">
+          <div class="label">Küche</div>
+          <div class="val">Italienisch</div>
+        </div>
+        <div class="stat-item">
+          <div class="label">Vor Ort</div>
+          <div class="val">Dine-in · Takeaway</div>
+        </div>
+        <div class="stat-item">
+          <div class="label">Lieferung</div>
+          <div class="val">Kontaktlos</div>
+        </div>
+      </div>
+      <div class="badges">
+        <span class="badge">Frauengeführt</span>
+        <span class="badge">LGBTQ+ freundlich</span>
+        <span class="badge">Familienfreundlich</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="about reveal" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div style="margin-bottom:26px;">
+        <span class="kicker">Über uns</span>
+        <h2 style="margin-top:12px;">Seit Jahren ein <br>ruhiger Tisch in Dornstadt</h2>
+      </div>
+      <p>Marco Polo liegt an der Lange Straße 22 und ist bei Stammgästen bekannt für seine entspannte Atmosphäre, saubere Küche und Preise, die fair bleiben — auch wenn der Teller randvoll ist.</p>
+      <p>Ob Mittagspause, Familienessen oder spontane Bestellung zum Mitnehmen: Pizza, Pasta und Klassiker der italienischen Küche kommen hier ohne unnötigen Schnickschnack auf den Tisch.</p>
+    </div>
+    <div class="hours-card" style="position:relative; overflow:hidden;">
+      <svg class="pizza-mini" viewBox="0 0 200 200" aria-hidden="true" style="width:56px; height:56px; top:-14px; right:-14px; opacity:0.7;"><use href="#pizza-full"/></svg>
+      <h3>Öffnungszeiten</h3>
+      <div class="hours-row"><span class="day">Montag</span><span class="time">11:30–14:30, 17:00–22:00</span></div>
+      <div class="hours-row"><span class="day">Dienstag</span><span class="time">11:30–14:30, 17:00–22:00</span></div>
+      <div class="hours-row"><span class="day">Mittwoch</span><span class="time">11:30–14:30, 17:00–22:00</span></div>
+      <div class="hours-row"><span class="day">Donnerstag</span><span class="time">11:30–14:30, 17:00–22:00</span></div>
+      <div class="hours-row"><span class="day">Freitag</span><span class="time">11:30–14:30, 17:00–23:00</span></div>
+      <div class="hours-row today"><span class="day">Samstag<span class="now-flag">Heute</span></span><span class="time">12:00–23:00</span></div>
+      <div class="hours-row"><span class="day">Sonntag</span><span class="time">12:00–22:00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu reveal" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Speisekarte</span>
+        <h2 style="margin-top:12px;">Aus Ofen und Topf</h2>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:flex-end; gap:6px;">
+        <span class="tag">Auswahl der Klassiker</span>
+        <span class="rating-badge"><span class="rb-stars">★★★★★</span>4.5<span class="rb-count">· 482 Bewertungen</span></span>
+      </div>
+      <svg class="pizza-mini" viewBox="0 0 200 200" aria-hidden="true"><use href="#pizza-full"/></svg>
+    </div>
+    <div class="menu-cols">
+      <div>
+        <div class="menu-cat">
+          <h3>Antipasti</h3>
+          <div class="menu-item">
+            <span class="mi-name">Bruschetta al Pomodoro<span class="mi-desc">Geröstetes Brot, Tomaten, Knoblauch, Basilikum</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">6,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Insalata Caprese<span class="mi-desc">Mozzarella, Tomaten, Basilikum, Olivenöl</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">8,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Vitello Tonnato<span class="mi-desc">Kalbfleisch, Thunfischsauce, Kapern</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">10,50 €</span>
+          </div>
+        </div>
+        <div class="menu-cat">
+          <h3>Insalate</h3>
+          <div class="menu-item">
+            <span class="mi-name">Insalata Mista<span class="mi-desc">Gemischter Salat der Saison</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">5,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Insalata Marco Polo<span class="mi-desc">Salat, Hähnchenbrust, Parmesan, Croutons</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">12,00 €</span>
+          </div>
+        </div>
+        <div class="menu-cat" style="margin-bottom:0;">
+          <h3>Dolci &amp; Bevande</h3>
+          <div class="menu-item">
+            <span class="mi-name">Tiramisù della Casa<span class="mi-desc">Hausgemacht, klassisch</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">5,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Panna Cotta<span class="mi-desc">Mit Waldbeersauce</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">5,00 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Hauswein 0,2 l<span class="mi-desc">Rot oder weiß</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">4,50 €</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="menu-cat">
+          <h3>Pasta</h3>
+          <div class="menu-item">
+            <span class="mi-name">Lasagne<span class="mi-desc">Hausgemacht, im Ofen gratiniert</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">10,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Spaghetti Siziliana<span class="mi-desc">Tomate, Auberginen, Oliven, Ricotta salata</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">11,00 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Spaghetti Bolognese<span class="mi-desc">Klassische Rinderhack-Sauce</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">9,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Penne all'Arrabbiata<span class="mi-desc">Tomate, Knoblauch, Peperoncino</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">9,00 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Tagliatelle ai Funghi<span class="mi-desc">Steinpilze, Sahne, Parmesan</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">11,50 €</span>
+          </div>
+        </div>
+        <div class="menu-cat" style="margin-bottom:0;">
+          <h3><svg class="cat-ico" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4 L56 50 A30 30 0 0 1 4 50 Z" fill="currentColor" opacity="0.85"/><circle cx="30" cy="30" r="4" fill="var(--paper-2)"/><circle cx="22" cy="40" r="3" fill="var(--paper-2)"/><circle cx="37" cy="40" r="3" fill="var(--paper-2)"/></svg>Pizza aus dem Steinofen</h3>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Margherita<span class="mi-desc">Tomate, Mozzarella, Basilikum</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">7,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Pepperoni<span class="mi-desc">Tomate, Mozzarella, scharfe Salami</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">9,00 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Marco Polo<span class="mi-desc">Tomate, Mozzarella, Schinken, Champignons, Ei</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">10,00 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Quattro Formaggi<span class="mi-desc">Mozzarella, Gorgonzola, Parmesan, Emmentaler</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">10,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Frutti di Mare<span class="mi-desc">Tomate, Mozzarella, Meeresfrüchte, Knoblauch</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">12,50 €</span>
+          </div>
+          <div class="menu-item">
+            <span class="mi-name">Pizza Vegetaria<span class="mi-desc">Tomate, Mozzarella, Ofengemüse der Saison</span></span>
+            <span class="mi-fill"></span>
+            <span class="mi-price">9,50 €</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="menu-note">Alle Preise inkl. MwSt. Allergene und Zusatzstoffe erfragen Sie bitte beim Service.</p>
+  </div>
+</section>
+
+<section class="busy reveal">
+  <div class="wrap">
+    <div class="busy-card">
+      <div class="busy-head">
+        <div>
+          <span class="kicker">Auslastung</span>
+          <h3 style="margin-top:10px;">Stoßzeiten — Samstag</h3>
+        </div>
+        <span class="live-pill"><span class="live-dot"></span>Live · gerade viel los</span>
+      </div>
+      <div class="chart" id="busy-chart">
+        <div class="bar-col"><div class="bar" data-h="18" data-pct="Ruhig"></div><span class="bar-label">6</span></div>
+        <div class="bar-col"><div class="bar" data-h="34" data-pct="Locker"></div><span class="bar-label">8</span></div>
+        <div class="bar-col"><div class="bar" data-h="52" data-pct="Mittel"></div><span class="bar-label">10</span></div>
+        <div class="bar-col"><div class="bar" data-h="70" data-pct="Gut besucht"></div><span class="bar-label">12</span></div>
+        <div class="bar-col"><div class="bar" data-h="58" data-pct="Mittel"></div><span class="bar-label">14</span></div>
+        <div class="bar-col"><div class="bar" data-h="40" data-pct="Locker"></div><span class="bar-label">16</span></div>
+        <div class="bar-col"><div class="bar" data-h="62" data-pct="Gut besucht"></div><span class="bar-label">18</span></div>
+        <div class="bar-col"><div class="bar" data-h="100" data-pct="Sehr voll"></div><span class="bar-label">20</span></div>
+        <div class="bar-col"><div class="bar now" data-h="92" data-pct="Jetzt: voll"></div><span class="bar-label">21</span></div>
+        <div class="bar-col"><div class="bar" data-h="66" data-pct="Gut besucht"></div><span class="bar-label">22</span></div>
+        <div class="bar-col"><div class="bar" data-h="30" data-pct="Locker"></div><span class="bar-label">23</span></div>
+        <div class="bar-col"><div class="bar" data-h="8" data-pct="Ruhig"></div><span class="bar-label">24</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker">Bewertungen</span>
+        <h2 style="margin-top:12px;">Was Gäste sagen</h2>
+      </div>
+      <span class="tag">4.5 ★ · 482 Bewertungen</span>
+      <svg class="pizza-mini" viewBox="0 0 200 200" aria-hidden="true"><use href="#pizza-full"/></svg>
+    </div>
+    <div class="review-grid reveal reveal-stagger">
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"Ein ruhiger, gepflegter Ort mit köstlicher Pasta und Pizza. Die Preise sind sehr fair."</p>
+        <div class="review-who"><span>Gersi Ç.</span><span>Local Guide</span></div>
+      </div>
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"Service ist super freundlich, die Preise angemessen. Authentisch italienisch — auf höchstem Niveau."</p>
+        <div class="review-who"><span>Gevatter S.</span><span>Local Guide</span></div>
+      </div>
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-quote">"Take-away für die ganze Familie bestellt — sauber verpackt, pünktlich fertig, gutes Preis-Leistungs-Verhältnis."</p>
+        <div class="review-who"><span>Sagar S.</span><span>Local Guide</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="visit" class="reveal" style="position:relative; overflow:hidden;">
+  <svg class="pizza-mini" viewBox="0 0 200 200" aria-hidden="true"><use href="#pizza-full"/></svg>
+  <div class="wrap visit-grid">
+    <div>
+      <div style="margin-bottom:26px; display:flex; align-items:baseline; gap:16px; flex-wrap:wrap;">
+        <div>
+          <span class="kicker" style="color:var(--crust);">Kontakt</span>
+          <h2 style="margin-top:12px;">Vorbeikommen</h2>
+        </div>
+        <span class="rating-badge"><span class="rb-stars">★★★★★</span>4.5<span class="rb-count">· 482 Bewertungen</span></span>
+      </div>
+      <ul class="visit-list">
+        <li><span class="k">Adresse</span><span>Lange Str. 22, 89160 Dornstadt</span></li>
+        <li><span class="k">Telefon</span><a href="tel:+4907348966425">07348 966425</a></li>
+        <li><span class="k">Web</span><a href="https://infos-ulm.de" target="_blank" rel="noopener">infos-ulm.de</a></li>
+        <li><span class="k">Angebot</span><span>Dine-in · Takeaway · Kontaktlose Lieferung</span></li>
+      </ul>
+    </div>
+    <div class="map-card">
+      <span class="addr">Lange Str. 22<br>89160 Dornstadt</span>
+      <span class="code">Plus Code: FW8V+RM Dornstadt</span>
+      <a class="btn primary" style="align-self:flex-start;" href="https://maps.app.goo.gl/PYbt3fndKRHUifBEA" target="_blank" rel="noopener">Route planen</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© Ristorante Pizzeria Marco Polo · Dornstadt</span>
+    <span>Angaben laut Google-Eintrag, ohne Gewähr</span>
+  </div>
+</footer>
+
+<div class="deposit-overlay" id="deposit-overlay" aria-hidden="true">
+  <div class="deposit-card" role="dialog" aria-modal="true" aria-labelledby="deposit-title">
+    <button class="deposit-close" id="deposit-close" type="button" aria-label="Schließen">✕</button>
+    <h3 id="deposit-title">Reservierungs-Anzahlung</h3>
+    <p class="deposit-sub">Für größere Gruppen oder besondere Anlässe sichern Sie Ihren Tisch mit einer kleinen Anzahlung per PayPal.</p>
+    <div class="deposit-amounts">
+      <button type="button" class="dep-amt" data-amt="10">10 €</button>
+      <button type="button" class="dep-amt active" data-amt="20">20 €</button>
+      <button type="button" class="dep-amt" data-amt="30">30 €</button>
+      <button type="button" class="dep-amt" data-amt="50">50 €</button>
+    </div>
+    <label class="deposit-label">Name für die Reservierung
+      <input type="text" id="dep-name" placeholder="Ihr Name" class="deposit-input">
+    </label>
+    <a id="deposit-pay" class="btn primary deposit-pay" href="https://www.paypal.com/paypalme/MarcoPoloDornstadt/20EUR" target="_blank" rel="noopener">
+      Mit PayPal bezahlen — <span id="dep-amt-label">20 €</span>
+    </a>
+    <p class="deposit-note">Die Anzahlung wird bei Ihrem Besuch mit der Rechnung verrechnet. Fragen? Rufen Sie uns unter 07348 966425 an.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function(el){ io.observe(el); });
+})();
+
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // animated count-up numbers
+  var counters = document.querySelectorAll('.count-target');
+  function runCounter(el){
+    var to = parseFloat(el.getAttribute('data-count-to'));
+    var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    if(reduce || isNaN(to)){ el.textContent = to.toFixed(decimals); return; }
+    var start = null, duration = 1100;
+    function tick(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (to * eased).toFixed(decimals);
+      if(p < 1){ requestAnimationFrame(tick); }
+      else { el.textContent = to.toFixed(decimals); el.classList.add('count-pop'); }
+    }
+    requestAnimationFrame(tick);
+  }
+  if('IntersectionObserver' in window && counters.length){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ runCounter(entry.target); cio.unobserve(entry.target); }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function(el){ cio.observe(el); });
+  } else {
+    counters.forEach(runCounter);
+  }
+
+  // popular-times chart: tooltips + grow-in on reveal
+  var chart = document.getElementById('busy-chart');
+  if(chart){
+    var bars = chart.querySelectorAll('.bar');
+    bars.forEach(function(bar){
+      var tip = document.createElement('span');
+      tip.className = 'bar-tip';
+      tip.textContent = (bar.getAttribute('data-pct') || '') + ' · ' + bar.getAttribute('data-h') + '%';
+      bar.appendChild(tip);
+    });
+    function growBars(){
+      bars.forEach(function(bar, i){
+        bar.style.transitionDelay = reduce ? '0s' : (i * 55) + 'ms';
+        bar.style.height = bar.getAttribute('data-h') + '%';
+      });
+    }
+    if('IntersectionObserver' in window){
+      var bio = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){ growBars(); bio.unobserve(entry.target); }
+        });
+      }, { threshold: 0.4 });
+      bio.observe(chart);
+    } else {
+      growBars();
+    }
+  }
+
+  // smooth-scroll for in-page nav links (works even without native CSS scroll-behavior support)
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    link.addEventListener('click', function(e){
+      var id = link.getAttribute('href').slice(1);
+      var target = document.getElementById(id);
+      if(!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      history.pushState(null, '', '#' + id);
+    });
+  });
+
+  // PayPal deposit modal
+  var overlay = document.getElementById('deposit-overlay');
+  var openBtn = document.getElementById('deposit-open');
+  var closeBtn = document.getElementById('deposit-close');
+  var amtBtns = document.querySelectorAll('.dep-amt');
+  var payLink = document.getElementById('deposit-pay');
+  var amtLabel = document.getElementById('dep-amt-label');
+  var nameInput = document.getElementById('dep-name');
+  var PAYPAL_ME = 'MarcoPoloDornstadt'; // Platzhalter-Handle — bitte durch den echten PayPal.me-Benutzernamen des Restaurants ersetzen
+  var currentAmt = 20;
+
+  function updatePayLink(){
+    payLink.href = 'https://www.paypal.com/paypalme/' + PAYPAL_ME + '/' + currentAmt + 'EUR';
+    amtLabel.textContent = currentAmt + ' €';
+  }
+  function openModal(){
+    if(!overlay) return;
+    overlay.classList.add('open');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    if(!overlay) return;
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  if(openBtn){ openBtn.addEventListener('click', openModal); }
+  if(closeBtn){ closeBtn.addEventListener('click', closeModal); }
+  if(overlay){
+    overlay.addEventListener('click', function(e){ if(e.target === overlay){ closeModal(); } });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(); }
+  });
+  amtBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      amtBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentAmt = btn.getAttribute('data-amt');
+      updatePayLink();
+    });
+  });
+  if(nameInput && payLink){
+    nameInput.addEventListener('input', function(){
+      payLink.setAttribute('aria-label', 'PayPal-Anzahlung für ' + (nameInput.value || 'Reservierung'));
+    });
+  }
+  updatePayLink();
+})();
+</script>
+
+</body></html>
